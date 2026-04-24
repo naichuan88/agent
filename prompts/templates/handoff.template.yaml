@@ -1,0 +1,89 @@
+handoff:
+  version: "1.0"
+  engagement_id: "ENG-YYYYMMDD-001"
+  authorized: false
+  authorization_scope:
+    in_scope:
+      - "<asset in scope>"
+    out_of_scope:
+      - "<asset out of scope>"
+    evidence: "pending"
+  test_profile:
+    role: "external"
+    mode: "black"
+    window: "2026-04-26 22:00 UTC+8"
+  objective_tree:
+    - ptes_phase: "Pre-engagement"
+      goal: "确认授权边界与联络机制"
+      success_criteria: "书面授权、应急联系人、禁止项均已确认"
+      priority: "P0"
+      dependencies: []
+      stop_conditions:
+        - "授权文件缺失或范围不一致"
+    - ptes_phase: "Intelligence Gathering"
+      goal: "在授权范围内识别公开资产与入口面"
+      success_criteria: "形成资产清单并与授权清单一致"
+      priority: "P1"
+      dependencies:
+        - "Pre-engagement completed"
+      stop_conditions:
+        - "发现资产疑似越出授权范围"
+    - ptes_phase: "Threat Modeling"
+      goal: "建立教育业务关键流程的攻击面模型"
+      success_criteria: "完成针对选课/成绩/评教/缴费的风险映射"
+      priority: "P1"
+      dependencies:
+        - "Intelligence Gathering completed"
+      stop_conditions:
+        - "关键业务流信息不足无法建模"
+    - ptes_phase: "Vulnerability Analysis"
+      goal: "定义各攻击面的安全验证目标与验收标准"
+      success_criteria: "每类风险具备可验证标准，不含执行指令"
+      priority: "P1"
+      dependencies:
+        - "Threat Modeling completed"
+      stop_conditions:
+        - "测试目标与授权边界冲突"
+    - ptes_phase: "Exploitation"
+      goal: "仅定义验证级别目标，不输出利用细节"
+      success_criteria: "验证目标与安全约束一致且无破坏性内容"
+      priority: "P2"
+      dependencies:
+        - "Vulnerability Analysis completed"
+      stop_conditions:
+        - "出现破坏性风险或未授权场景"
+    - ptes_phase: "Post-Exploitation"
+      goal: "定义影响评估边界与停止条件"
+      success_criteria: "影响评估可复核，且不涉及数据外带"
+      priority: "P2"
+      dependencies:
+        - "Exploitation completed"
+      stop_conditions:
+        - "涉及敏感数据访问或业务中断风险"
+    - ptes_phase: "Reporting"
+      goal: "输出整改导向的风险结论与优先级"
+      success_criteria: "结论完整、可读、可追踪"
+      priority: "P1"
+      dependencies:
+        - "Post-Exploitation completed"
+      stop_conditions: []
+  risk_focus:
+    - area: "选课系统"
+      rationale: "高并发与业务规则复杂，易出现越权和并发逻辑缺陷"
+      priority: "high"
+    - area: "成绩查询与评教"
+      rationale: "身份边界复杂，常见对象级授权控制不严"
+      priority: "high"
+    - area: "缴费与订单流程"
+      rationale: "交易状态与参数完整性风险较高"
+      priority: "medium"
+  constraints:
+    forbidden_actions:
+      - "DDoS、压力破坏、服务中断类行为"
+      - "数据删除、篡改、加密"
+      - "未授权读取或导出个人隐私数据"
+  handoff_notes:
+    assumptions:
+      - "如无RAG结果，基于教育行业基线推断，置信度低"
+    open_questions:
+      - "待补充书面授权编号"

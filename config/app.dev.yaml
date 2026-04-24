@@ -1,0 +1,6 @@
+app:
+  log_level: "DEBUG"
+
+state_store:
+  session_dir: ".runtime/dev-sessions"
+  event_log_path: ".runtime/dev-events.jsonl"
