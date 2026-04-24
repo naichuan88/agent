@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from typer.testing import CliRunner
 
-from pentest_scoping_agent.cli import app
+from pentest_scoping_agent.cli import app, _safe_text_for_encoding
 
 
 runner = CliRunner()
@@ -43,3 +43,9 @@ def test_default_invocation_starts_chat() -> None:
     )
     assert result.exit_code == 0
     assert "VOSS Chat" in result.stdout
+
+
+def test_safe_text_for_encoding_handles_non_breaking_hyphen_on_gbk() -> None:
+    raw = "non‑breaking\u2011hyphen"
+    safe = _safe_text_for_encoding(raw, "gbk")
+    safe.encode("gbk")

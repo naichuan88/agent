@@ -7,9 +7,9 @@ app:
 
 llm:
   provider: "openai_compatible"
-  model: "gpt-4o-mini"
-  base_url: "${OPENAI_BASE_URL}"
-  api_key_env: "OPENAI_API_KEY"
+  model: "deepseek-v4-pro"
+  base_url: "https://api.deepseek.com"
+  api_key_env: "DEEPSEEK_API_KEY"
   temperature: 0.2
   timeout_sec: 60
 

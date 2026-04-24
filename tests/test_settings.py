@@ -4,6 +4,7 @@ from pathlib import Path
 
 import yaml
 
+from pentest_scoping_agent.runtime import create_llm_client
 from pentest_scoping_agent.settings import load_settings, resolve_key_path
 
 
@@ -68,3 +69,22 @@ def test_change_request_key_paths_exist() -> None:
     )
     for key_path in mapping["allowed_key_paths"]:
         assert resolve_key_path(config_data, key_path), f"Missing key path: {key_path}"
+
+
+def test_env_file_api_key_is_available_for_llm_client(tmp_path: Path, monkeypatch) -> None:
+    env_file = tmp_path / ".env"
+    env_file.write_text(
+        "\n".join(
+            [
+                "DEEPSEEK_API_KEY=test-deepseek-key-from-env-file",
+                "DEEPSEEK_BASE_URL=https://api.deepseek.com",
+            ]
+        ),
+        encoding="utf-8",
+    )
+    monkeypatch.delenv("DEEPSEEK_API_KEY", raising=False)
+    settings = load_settings(config_path="config/app.yaml", env_file=str(env_file))
+    assert settings.llm.api_key == "test-deepseek-key-from-env-file"
+
+    client = create_llm_client(settings)
+    assert client is not None
