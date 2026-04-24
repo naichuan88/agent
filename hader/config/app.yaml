@@ -1,0 +1,60 @@
+﻿app:
+  name: "voss"
+  env: "dev"
+  log_level: "INFO"
+  timezone: "Asia/Shanghai"
+  locale: "zh-CN"
+
+llm:
+  provider: "openai_compatible"
+  model: "deepseek-v4-pro"
+  base_url: "https://api.deepseek.com"
+  api_key_env: "DEEPSEEK_API_KEY"
+  temperature: 0.2
+  timeout_sec: 60
+
+prompt:
+  system_prompt_path: "prompts/pentest_scoping_agent_v2.md"
+  handoff_template_path: "prompts/templates/handoff.template.yaml"
+  enforce_dual_output: true
+  max_clarification_rounds: 3
+  default_language: "zh-CN"
+
+guardrails:
+  require_authorization: true
+  refuse_destructive_intent: true
+  refuse_privacy_theft: true
+  refusal_text: "[拒绝执行] 检测到未授权或破坏性意图。渗透测试必须在合法授权内进行。请提供有效授权文件或调整需求后重试。"
+
+vectorstore:
+  backend: "memory"
+  collection: "edu_pentest_knowledge"
+  top_k: 5
+  embedding_provider: "mock"
+
+agent_bus:
+  backend: "in_memory"
+  topic_prefix: "pentest.scope"
+  request_timeout_sec: 30
+
+state_store:
+  backend: "local_file"
+  session_dir: ".runtime/sessions"
+  event_log_path: ".runtime/events.jsonl"
+
+cli:
+  mode: "codex_style"
+  interactive_default: true
+  quick_commands:
+    - "/help"
+    - "/review"
+    - "/report"
+    - "/pause"
+    - "/resume"
+    - "/stop"
+    - "/exit"
+
+output:
+  emit_markdown: true
+  emit_yaml: true
+  yaml_block_name: "handoff"
