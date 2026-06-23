@@ -1,0 +1,55 @@
+﻿# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Trae AI
+.trae/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Cache
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.cache/
+
+# Node
+node_modules/
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Data files
+data/
+*.db
+*.sqlite3
+
+# Binary executables
+*.exe
+*.dll

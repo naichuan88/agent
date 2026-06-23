@@ -1,0 +1,1877 @@
+{
+    "info": {
+        "args": "D:\\AI-AGENT\\GongPei-AGENT\\app\\tools\\dirsearch\\dirsearch.py -u http://120.27.240.129:8081/ -e php,html,js,bak -w D:\\AI-AGENT\\GongPei-AGENT\\app\\tools\\dirsearch\\db\\dicc.txt -t 20 -r -R 3 -o D:\\AI-AGENT\\GongPei-AGENT\\app\\tools\\dirsearch\\scan_result_1779673360.json -O json -x 404,500,502,503 --follow-redirects --random-agent --timeout 10 --max-time 900 --no-color -q",
+        "time": "2026-05-25 09:42:40"
+    },
+    "results": [
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/.git/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/"
+        },
+        {
+            "contentLength": 795,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 400,
+            "url": "http://120.27.240.129:8081/\\..\\..\\..\\..\\..\\..\\..\\..\\..\\etc\\passwd"
+        },
+        {
+            "contentLength": 795,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 400,
+            "url": "http://120.27.240.129:8081/a%5c.aspx"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/admin/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/api/swagger/ui/index"
+        },
+        {
+            "contentLength": 2076,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/feedback"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/index.jsp"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/index~"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/login/index"
+        },
+        {
+            "contentLength": 3262,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/products"
+        },
+        {
+            "contentLength": 3253,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/strona_2"
+        },
+        {
+            "contentLength": 2068,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/upload"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/.git/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/"
+        },
+        {
+            "contentLength": 795,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 400,
+            "url": "http://120.27.240.129:8081/;admin/\\..\\..\\..\\..\\..\\..\\..\\..\\..\\etc\\passwd"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;json/"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;login/"
+        },
+        {
+            "contentLength": 3253,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/_www"
+        },
+        {
+            "contentLength": 795,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 400,
+            "url": "http://120.27.240.129:8081/;admin/a%5c.aspx"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/admin/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/api/swagger/ui/index"
+        },
+        {
+            "contentLength": 2076,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/feedback"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/index.jsp"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/index~"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/login/index"
+        },
+        {
+            "contentLength": 3262,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/products"
+        },
+        {
+            "contentLength": 3253,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/reseller"
+        },
+        {
+            "contentLength": 2068,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/upload"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/.git/index"
+        },
+        {
+            "contentLength": 3253,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/.ssh/config"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;admin/"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;json/"
+        },
+        {
+            "contentLength": 795,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 400,
+            "url": "http://120.27.240.129:8081/;json/\\..\\..\\..\\..\\..\\..\\..\\..\\..\\etc\\passwd"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;login/"
+        },
+        {
+            "contentLength": 795,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 400,
+            "url": "http://120.27.240.129:8081/;json/a%5c.aspx"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/admin/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/api/swagger/ui/index"
+        },
+        {
+            "contentLength": 2076,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/feedback"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/index.jsp"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/index~"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/login/index"
+        },
+        {
+            "contentLength": 3253,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/pma4/"
+        },
+        {
+            "contentLength": 3262,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/products"
+        },
+        {
+            "contentLength": 2068,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/upload"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/.git/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;admin/"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;json/"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;login/"
+        },
+        {
+            "contentLength": 795,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 400,
+            "url": "http://120.27.240.129:8081/;login/\\..\\..\\..\\..\\..\\..\\..\\..\\..\\etc\\passwd"
+        },
+        {
+            "contentLength": 795,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 400,
+            "url": "http://120.27.240.129:8081/;login/a%5c.aspx"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/admin/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/api/swagger/ui/index"
+        },
+        {
+            "contentLength": 3253,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/docs"
+        },
+        {
+            "contentLength": 2076,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/feedback"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/index.jsp"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/index~"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/login/index"
+        },
+        {
+            "contentLength": 3253,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/phpMyAdmin-2.11.8.1/"
+        },
+        {
+            "contentLength": 3262,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/products"
+        },
+        {
+            "contentLength": 2068,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/upload"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/.git/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/;admin/"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/;login/"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/;json/"
+        },
+        {
+            "contentLength": 795,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 400,
+            "url": "http://120.27.240.129:8081/;admin/;admin/\\..\\..\\..\\..\\..\\..\\..\\..\\..\\etc\\passwd"
+        },
+        {
+            "contentLength": 795,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 400,
+            "url": "http://120.27.240.129:8081/;admin/;admin/a%5c.aspx"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/admin/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/api/swagger/ui/index"
+        },
+        {
+            "contentLength": 3253,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/fabric/"
+        },
+        {
+            "contentLength": 2076,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/feedback"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/index.jsp"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/index~"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/login/index"
+        },
+        {
+            "contentLength": 3262,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/products"
+        },
+        {
+            "contentLength": 2068,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/upload"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;json/.git/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;json/;json/"
+        },
+        {
+            "contentLength": 795,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 400,
+            "url": "http://120.27.240.129:8081/;admin/;json/\\..\\..\\..\\..\\..\\..\\..\\..\\..\\etc\\passwd"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;json/;login/"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;json/;admin/"
+        },
+        {
+            "contentLength": 795,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 400,
+            "url": "http://120.27.240.129:8081/;admin/;json/a%5c.aspx"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;json/admin/index"
+        },
+        {
+            "contentLength": 3253,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;json/admin_test"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;json/api/swagger/ui/index"
+        },
+        {
+            "contentLength": 2076,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;json/feedback"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;json/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;json/index.jsp"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;json/index~"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;json/login/index"
+        },
+        {
+            "contentLength": 3262,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;json/products"
+        },
+        {
+            "contentLength": 2068,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;json/upload"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;login/.git/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;login/;admin/"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;login/;login/"
+        },
+        {
+            "contentLength": 795,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 400,
+            "url": "http://120.27.240.129:8081/;admin/;login/\\..\\..\\..\\..\\..\\..\\..\\..\\..\\etc\\passwd"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;login/;json/"
+        },
+        {
+            "contentLength": 795,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 400,
+            "url": "http://120.27.240.129:8081/;admin/;login/a%5c.aspx"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;login/admin/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;login/api/swagger/ui/index"
+        },
+        {
+            "contentLength": 2076,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;login/feedback"
+        },
+        {
+            "contentLength": 3253,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;login/globes_admin/"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;login/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;login/index.jsp"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;login/index~"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;login/login/index"
+        },
+        {
+            "contentLength": 3262,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;login/products"
+        },
+        {
+            "contentLength": 2068,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;login/upload"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;admin/.git/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;admin/;admin/"
+        },
+        {
+            "contentLength": 795,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 400,
+            "url": "http://120.27.240.129:8081/;json/;admin/\\..\\..\\..\\..\\..\\..\\..\\..\\..\\etc\\passwd"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;admin/;json/"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;admin/;login/"
+        },
+        {
+            "contentLength": 795,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 400,
+            "url": "http://120.27.240.129:8081/;json/;admin/a%5c.aspx"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;admin/admin/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;admin/api/swagger/ui/index"
+        },
+        {
+            "contentLength": 2076,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;admin/feedback"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;admin/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;admin/index.jsp"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;admin/index~"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;admin/login/index"
+        },
+        {
+            "contentLength": 3262,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;admin/products"
+        },
+        {
+            "contentLength": 2068,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;admin/upload"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;json/.git/index"
+        },
+        {
+            "contentLength": 3253,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;json/.hg/store/data/"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;json/;admin/"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;json/;json/"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;json/;login/"
+        },
+        {
+            "contentLength": 795,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 400,
+            "url": "http://120.27.240.129:8081/;json/;json/\\..\\..\\..\\..\\..\\..\\..\\..\\..\\etc\\passwd"
+        },
+        {
+            "contentLength": 795,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 400,
+            "url": "http://120.27.240.129:8081/;json/;json/a%5c.aspx"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;json/admin/index"
+        },
+        {
+            "contentLength": 3253,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;json/adminonly"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;json/api/swagger/ui/index"
+        },
+        {
+            "contentLength": 2076,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;json/feedback"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;json/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;json/index.jsp"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;json/index~"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;json/login/index"
+        },
+        {
+            "contentLength": 3262,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;json/products"
+        },
+        {
+            "contentLength": 2068,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;json/upload"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;login/.git/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;login/;admin/"
+        },
+        {
+            "contentLength": 795,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 400,
+            "url": "http://120.27.240.129:8081/;json/;login/\\..\\..\\..\\..\\..\\..\\..\\..\\..\\etc\\passwd"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;login/;login/"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;login/;json/"
+        },
+        {
+            "contentLength": 795,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 400,
+            "url": "http://120.27.240.129:8081/;json/;login/a%5c.aspx"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;login/admin/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;login/api/swagger/ui/index"
+        },
+        {
+            "contentLength": 2076,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;login/feedback"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;login/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;login/index.jsp"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;login/index~"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;login/login/index"
+        },
+        {
+            "contentLength": 3262,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;login/products"
+        },
+        {
+            "contentLength": 2068,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/;login/upload"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/pma4/..;/"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/pma4/.git/index"
+        },
+        {
+            "contentLength": 795,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 400,
+            "url": "http://120.27.240.129:8081/;json/pma4/\\..\\..\\..\\..\\..\\..\\..\\..\\..\\etc\\passwd"
+        },
+        {
+            "contentLength": 795,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 400,
+            "url": "http://120.27.240.129:8081/;json/pma4/a%5c.aspx"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/pma4/admin/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/pma4/api/swagger/ui/index"
+        },
+        {
+            "contentLength": 2076,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/pma4/feedback"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/pma4/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/pma4/index~"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/pma4/login/index"
+        },
+        {
+            "contentLength": 3262,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/pma4/products"
+        },
+        {
+            "contentLength": 2068,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;json/pma4/upload"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;admin/.git/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;admin/;login/"
+        },
+        {
+            "contentLength": 795,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 400,
+            "url": "http://120.27.240.129:8081/;login/;admin/\\..\\..\\..\\..\\..\\..\\..\\..\\..\\etc\\passwd"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;admin/;admin/"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;admin/;json/"
+        },
+        {
+            "contentLength": 795,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 400,
+            "url": "http://120.27.240.129:8081/;login/;admin/a%5c.aspx"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;admin/admin/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;admin/api/swagger/ui/index"
+        },
+        {
+            "contentLength": 2076,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;admin/feedback"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;admin/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;admin/index.jsp"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;admin/index~"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;admin/login/index"
+        },
+        {
+            "contentLength": 3262,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;admin/products"
+        },
+        {
+            "contentLength": 2068,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;admin/upload"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;json/.git/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;json/;admin/"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;json/;json/"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;json/;login/"
+        },
+        {
+            "contentLength": 795,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 400,
+            "url": "http://120.27.240.129:8081/;login/;json/\\..\\..\\..\\..\\..\\..\\..\\..\\..\\etc\\passwd"
+        },
+        {
+            "contentLength": 795,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 400,
+            "url": "http://120.27.240.129:8081/;login/;json/a%5c.aspx"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;json/admin/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;json/api/swagger/ui/index"
+        },
+        {
+            "contentLength": 2076,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;json/feedback"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;json/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;json/index.jsp"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;json/index~"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;json/login/index"
+        },
+        {
+            "contentLength": 3262,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;json/products"
+        },
+        {
+            "contentLength": 3253,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;json/rails/info/properties"
+        },
+        {
+            "contentLength": 2068,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;json/upload"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;login/.git/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;login/;admin/"
+        },
+        {
+            "contentLength": 795,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 400,
+            "url": "http://120.27.240.129:8081/;login/;login/\\..\\..\\..\\..\\..\\..\\..\\..\\..\\etc\\passwd"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;login/;login/"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;login/;json/"
+        },
+        {
+            "contentLength": 795,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 400,
+            "url": "http://120.27.240.129:8081/;login/;login/a%5c.aspx"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;login/admin/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;login/api/swagger/ui/index"
+        },
+        {
+            "contentLength": 2076,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;login/feedback"
+        },
+        {
+            "contentLength": 3253,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;login/hypermail"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;login/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;login/index.jsp"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;login/index~"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;login/login/index"
+        },
+        {
+            "contentLength": 3262,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;login/products"
+        },
+        {
+            "contentLength": 2068,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/;login/upload"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/phpMyAdmin-2.11.8.1/..;/"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/phpMyAdmin-2.11.8.1/.git/index"
+        },
+        {
+            "contentLength": 795,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 400,
+            "url": "http://120.27.240.129:8081/;login/phpMyAdmin-2.11.8.1/\\..\\..\\..\\..\\..\\..\\..\\..\\..\\etc\\passwd"
+        },
+        {
+            "contentLength": 795,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 400,
+            "url": "http://120.27.240.129:8081/;login/phpMyAdmin-2.11.8.1/a%5c.aspx"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/phpMyAdmin-2.11.8.1/admin/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/phpMyAdmin-2.11.8.1/api/swagger/ui/index"
+        },
+        {
+            "contentLength": 2076,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/phpMyAdmin-2.11.8.1/feedback"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/phpMyAdmin-2.11.8.1/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/phpMyAdmin-2.11.8.1/index~"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/phpMyAdmin-2.11.8.1/login/index"
+        },
+        {
+            "contentLength": 3262,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/phpMyAdmin-2.11.8.1/products"
+        },
+        {
+            "contentLength": 2068,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;login/phpMyAdmin-2.11.8.1/upload"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/;admin/.git/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/;admin/;admin/"
+        },
+        {
+            "contentLength": 795,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 400,
+            "url": "http://120.27.240.129:8081/;admin/;admin/;admin/\\..\\..\\..\\..\\..\\..\\..\\..\\..\\etc\\passwd"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/;admin/;json/"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/;admin/;login/"
+        },
+        {
+            "contentLength": 795,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 400,
+            "url": "http://120.27.240.129:8081/;admin/;admin/;admin/a%5c.aspx"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/;admin/admin/index"
+        },
+        {
+            "contentLength": 3253,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/;admin/adminisrator"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/;admin/api/swagger/ui/index"
+        },
+        {
+            "contentLength": 2076,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/;admin/feedback"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/;admin/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/;admin/index.jsp"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/;admin/index~"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/;admin/login/index"
+        },
+        {
+            "contentLength": 3262,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/;admin/products"
+        },
+        {
+            "contentLength": 2068,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/;admin/upload"
+        },
+        {
+            "contentLength": 3253,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/;admin/~operator"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/;login/.git/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/;login/;json/"
+        },
+        {
+            "contentLength": 795,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 400,
+            "url": "http://120.27.240.129:8081/;admin/;admin/;login/\\..\\..\\..\\..\\..\\..\\..\\..\\..\\etc\\passwd"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/;login/;admin/"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/;login/;login/"
+        },
+        {
+            "contentLength": 795,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 400,
+            "url": "http://120.27.240.129:8081/;admin/;admin/;login/a%5c.aspx"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/;login/admin/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/;login/api/swagger/ui/index"
+        },
+        {
+            "contentLength": 2076,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/;login/feedback"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/;login/index"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/;login/index.jsp"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/;login/index~"
+        },
+        {
+            "contentLength": 3398,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/;login/login/index"
+        },
+        {
+            "contentLength": 3253,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/;login/phpMyAdmin-2.6.2-pl1/"
+        },
+        {
+            "contentLength": 3262,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/;login/products"
+        },
+        {
+            "contentLength": 3253,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/;login/sql/phpmanager/"
+        },
+        {
+            "contentLength": 2068,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129:8081/;admin/;admin/;login/upload"
+        }
+    ]
+}

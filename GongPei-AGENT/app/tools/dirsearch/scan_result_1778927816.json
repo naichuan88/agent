@@ -1,0 +1,7 @@
+{
+    "info": {
+        "args": "D:\\AI-AGENT\\GongPei-AGENT\\app\\tools\\dirsearch\\dirsearch.py -u https://0f7a6784-618d-4a9b-bd99-dae9f3ae99e0.challenge.ctf.show -w D:\\AI-AGENT\\GongPei-AGENT\\app\\tools\\dirsearch\\db\\dicc.txt -t 5 -r -R 1 -o D:\\AI-AGENT\\GongPei-AGENT\\app\\tools\\dirsearch\\scan_result_1778927816.json -O json -x 404,500,502,503 --follow-redirects --random-agent --timeout 10 --max-time 60 --no-color -q",
+        "time": "2026-05-16 18:41:36"
+    },
+    "results": []
+}

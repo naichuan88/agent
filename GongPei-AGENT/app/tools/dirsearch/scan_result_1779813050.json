@@ -1,0 +1,57 @@
+{
+    "info": {
+        "args": "D:\\AI-AGENT\\GongPei-AGENT\\app\\tools\\dirsearch\\dirsearch.py -u http://120.27.240.129:80/ -w D:\\AI-AGENT\\GongPei-AGENT\\app\\tools\\dirsearch\\db\\dicc.txt -t 5 -r -R 1 -o D:\\AI-AGENT\\GongPei-AGENT\\app\\tools\\dirsearch\\scan_result_1779813050.json -O json -x 404,500,502,503 --follow-redirects --random-agent --timeout 10 --max-time 120 --no-color -q",
+        "time": "2026-05-27 00:30:50"
+    },
+    "results": [
+        {
+            "contentLength": 146,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 403,
+            "url": "http://120.27.240.129/assets/"
+        },
+        {
+            "contentLength": 146,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 403,
+            "url": "http://120.27.240.129/assets"
+        },
+        {
+            "contentLength": 3961,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129/check.php"
+        },
+        {
+            "contentLength": 15791,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129/index.php"
+        },
+        {
+            "contentLength": 15791,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 200,
+            "url": "http://120.27.240.129/index.php/login/"
+        },
+        {
+            "contentLength": 548,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 403,
+            "url": "http://120.27.240.129/uploads/"
+        },
+        {
+            "contentLength": 548,
+            "contentType": "text/html",
+            "redirect": "",
+            "status": 403,
+            "url": "http://120.27.240.129/uploads"
+        }
+    ]
+}

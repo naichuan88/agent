@@ -1,0 +1,7 @@
+{
+    "info": {
+        "args": "dirsearch.py -u https://example.com -e php -t 5 --max-time 5 -o test_output.json -O json --no-color -q",
+        "time": "2026-05-16 11:40:47"
+    },
+    "results": []
+}

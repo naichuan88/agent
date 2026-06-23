@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>工珮 AGENT 安全测试仪表盘</title>
+<script src="https://cdn.jsdelivr.net/npm/react@18/umd/react.production.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/react-dom@18/umd/react-dom.production.min.js"></script>
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: { primary: '#3B82F6', success: '#10B981', warning: '#F59E0B', danger: '#EF4444', info: '#06B6D4' }
+    }
+  }
+}
+</script>
+<style>
+/* ===== 系统字体栈（不依赖 Google Fonts CDN）===== */
+* { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans SC', sans-serif; }
+.font-mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+
+/* ===== 关键布局 CSS（不依赖 Tailwind 即时类）===== */
+body { margin: 0; background: #f9fafb; color: #1f2937; }
+#root { min-height: 100vh; }
+
+/* 工作流节点 */
+.node-circle {
+  width: 44px; height: 44px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  color: #fff; font-weight: bold; transition: all 0.3s;
+}
+.node-active  { background: linear-gradient(135deg, #3B82F6, #1D4ED8);
+                animation: breathe 2s ease-in-out infinite; }
+.node-done    { background: linear-gradient(135deg, #10B981, #059669); }
+.node-pending { background: #e2e8f0; color: #9ca3af; }
+.node-connector { width: 24px; height: 2px; border-radius: 2px; flex-shrink: 0; }
+.connector-done    { background: #34d399; }
+.connector-active  { background: #60a5fa; }
+.connector-pending { background: #e5e7eb; }
+
+/* 日志面板 */
+.log-panel { background: #0f172a; }
+.log-panel::-webkit-scrollbar { width: 8px; }
+.log-panel::-webkit-scrollbar-track { background: #1e293b; border-radius: 4px; }
+.log-panel::-webkit-scrollbar-thumb { background: #475569; border-radius: 4px; }
+
+/* 动画 */
+@keyframes breathe {
+  0%,100% { box-shadow: 0 0 0 0 rgba(59,130,246,.4); }
+  50%    { box-shadow: 0 0 0 12px rgba(59,130,246,0); }
+}
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes pulse-dot { 0%,100% { opacity: 1; } 50% { opacity: .4; } }
+
+/* 工具类 */
+.animate-breathe   { animation: breathe 2s ease-in-out infinite; }
+.animate-slide-in  { animation: slideIn .3s ease-out; }
+.animate-spin      { animation: spin 1s linear infinite; }
+.animate-pulse-dot { animation: pulse-dot 1.5s ease-in-out infinite; }
+
+/* 骨架屏 */
+.skeleton { background: linear-gradient(90deg, #e5e7eb 25%, #f3f4f6 50%, #e5e7eb 75%); background-size: 200% 100%; animation: shimmer 1.5s infinite; }
+@keyframes shimmer { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
+</style>
+</head>
+<body>
+
+<!-- 加载骨架屏（React 渲染前显示） -->
+<div id="loading-skeleton" style="max-width:1200px;margin:0 auto;padding:24px">
+  <div class="skeleton" style="height:56px;border-radius:12px;margin-bottom:16px"></div>
+  <div class="skeleton" style="height:80px;border-radius:12px;margin-bottom:16px"></div>
+  <div style="display:flex;gap:16px;margin-bottom:16px">
+    <div class="skeleton" style="flex:2;height:120px;border-radius:12px"></div>
+    <div class="skeleton" style="flex:1;height:120px;border-radius:12px"></div>
+  </div>
+  <div style="display:flex;gap:16px;margin-bottom:16px">
+    <div class="skeleton" style="flex:1;height:180px;border-radius:12px"></div>
+    <div class="skeleton" style="flex:1;height:180px;border-radius:12px"></div>
+  </div>
+  <div class="skeleton" style="height:280px;border-radius:12px"></div>
+</div>
+
+<div id="root"></div>
+
+<script type="text/babel">
+// ===== 错误边界 =====
+class ErrorBoundary extends React.Component {
+  constructor(props) { super(props); this.state = { hasError: false, error: null }; }
+  static getDerivedStateFromError(error) { return { hasError: true, error }; }
+  componentDidCatch(error, info) { console.error('Dashboard Error:', error, info); }
+  render() {
+    if (this.state.hasError) {
+      return React.createElement('div', {
+        style: { maxWidth: 600, margin: '80px auto', padding: 32, background: '#fef2f2', borderRadius: 16, border: '2px solid #fecaca', textAlign: 'center' }
+      },
+        React.createElement('h2', { style: { color: '#dc2626', marginBottom: 12 } }, '⚠️ 仪表盘加载失败'),
+        React.createElement('p', { style: { color: '#7f1d1d', marginBottom: 16, fontSize: 14 } }, '请刷新页面重试。如果问题持续，请检查网络连接。'),
+        React.createElement('button', {
+          onClick: () => window.location.reload(),
+          style: { background: '#dc2626', color: '#fff', border: 'none', padding: '10px 24px', borderRadius: 8, cursor: 'pointer', fontSize: 14, fontWeight: 600 }
+        }, '刷新页面')
+      );
+    }
+    return this.props.children;
+  }
+}
+
+// ===== 常量 =====
+const WORKFLOW_NODES = [
+  { id: 'intent_router',      name: '意图识别', icon: '🎯' },
+  { id: 'default_recon',      name: '基础侦察', icon: '🔍' },
+  { id: 'recon_aggregator',   name: '信息汇总', icon: '📊' },
+  { id: 'deep_recon_planner', name: '深度规划', icon: '🧠' },
+  { id: 'tool_dispatcher',    name: '深度扫描', icon: '⚡' },
+  { id: 'threat_modeling',    name: '威胁建模', icon: '🛡️' },
+  { id: 'pentest_react',      name: '渗透测试', icon: '💥' },
+  { id: 'report_generator',   name: '报告生成', icon: '📝' }
+];
+
+const NODE_ORDER = [
+  'intent_router', 'default_recon', 'recon_aggregator', 'deep_recon_planner',
+  'tool_dispatcher', 'threat_modeling', 'pentest_react', 'report_generator'
+];
+
+// ===== 组件 =====
+function TopNav({ connected, onStart, processing, elapsed }) {
+  const [t, setT] = React.useState(new Date());
+  React.useEffect(() => {
+    const i = setInterval(() => setT(new Date()), 1000);
+    return () => clearInterval(i);
+  }, []);
+
+  const elapsedMin = Math.floor(elapsed / 60);
+  const elapsedSec = elapsed % 60;
+
+  return (
+    <nav className="bg-white border-b border-gray-200 px-4 md:px-6 py-3 flex items-center justify-between shadow-sm flex-shrink-0">
+      <div className="flex items-center space-x-3">
+        <div className="w-9 h-9 bg-gradient-to-br from-blue-500 to-blue-600 rounded-lg flex items-center justify-center shadow flex-shrink-0">
+          <span className="text-white text-lg">🛡️</span>
+        </div>
+        <div className="hidden sm:block">
+          <h1 className="text-base md:text-lg font-semibold text-gray-800 leading-tight">工珮 AGENT 安全测试仪表盘</h1>
+        </div>
+      </div>
+      <div className="flex items-center space-x-3 md:space-x-5">
+        <div className="text-right hidden md:block">
+          <p className="text-sm font-medium text-gray-700">
+            {t.toLocaleDateString('zh-CN', { month: 'long', day: 'numeric', weekday: 'long' })}
+          </p>
+          <p className="text-xs text-gray-500">{t.toLocaleTimeString('zh-CN')}</p>
+        </div>
+        <div className="flex items-center space-x-1.5">
+          <div className={`w-2 h-2 rounded-full ${connected ? 'bg-green-500' : 'bg-red-500 animate-pulse-dot'}`}></div>
+          <span className="text-xs text-gray-600">{connected ? '已连接' : '未连接'}</span>
+        </div>
+        <button
+          onClick={onStart}
+          disabled={processing || !connected}
+          className="bg-blue-500 hover:bg-blue-600 disabled:bg-gray-300 disabled:cursor-not-allowed text-white px-3 md:px-4 py-2 rounded-lg font-medium transition-colors text-sm flex items-center space-x-1.5"
+        >
+          <span>🚀</span>
+          <span className="hidden sm:inline">{processing ? `处理中 ${elapsedMin}m${elapsedSec}s` : '开始扫描'}</span>
+        </button>
+      </div>
+    </nav>
+  );
+}
+
+function WorkflowBar({ activeNode, completedNodes }) {
+  const ordered = WORKFLOW_NODES.filter(n => NODE_ORDER.includes(n.id)).sort((a, b) => NODE_ORDER.indexOf(a.id) - NODE_ORDER.indexOf(b.id));
+
+  return (
+    <div className="bg-white rounded-xl p-4 shadow-sm border border-gray-100">
+      <h2 className="text-sm font-semibold text-gray-800 mb-3">工作流状态</h2>
+      <div className="flex items-center justify-between overflow-x-auto pb-1">
+        {ordered.map((node, idx) => {
+          const isActive = activeNode === node.id;
+          const isDone = completedNodes.includes(node.id);
+          const cls = isActive ? 'node-active animate-breathe' : isDone ? 'node-done' : 'node-pending';
+          const labelCls = isDone ? 'text-green-600' : isActive ? 'text-blue-600 font-medium' : 'text-gray-400';
+
+          return (
+            <div key={node.id} className="flex items-center flex-shrink-0">
+              <div className="flex flex-col items-center">
+                <div className={`node-circle ${cls}`}>{node.icon}</div>
+                <p className={`mt-1 text-xs max-w-[64px] text-center leading-tight ${labelCls}`}>{node.name}</p>
+              </div>
+              {idx < ordered.length - 1 && (
+                <div className={`node-connector mx-1 ${
+                  completedNodes.includes(ordered[idx + 1].id) ? 'connector-done'
+                  : activeNode === ordered[idx + 1].id ? 'connector-active'
+                  : 'connector-pending'
+                }`}></div>
+              )}
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
+
+function EventLog({ logs, paused, onToggle }) {
+  const ref = React.useRef(null);
+  React.useEffect(() => {
+    if (!paused && ref.current) ref.current.scrollTop = ref.current.scrollHeight;
+  }, [logs, paused]);
+
+  return (
+    <div className="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
+      <div className="bg-gray-800 px-4 py-2.5 flex items-center justify-between">
+        <div className="flex items-center space-x-2">
+          <span className="text-white font-semibold text-xs">📋 实时事件日志</span>
+          <span className={`text-xs px-1.5 py-0.5 rounded ${paused ? 'bg-yellow-600' : 'bg-green-600'} text-white`}>
+            {paused ? '⏸ 暂停' : '● LIVE'}
+          </span>
+        </div>
+        <button
+          onClick={onToggle}
+          className={`px-3 py-1 rounded text-xs font-medium transition-colors ${paused ? 'bg-green-600 hover:bg-green-700' : 'bg-gray-600 hover:bg-gray-500'} text-white`}
+        >
+          {paused ? '▶ 继续' : '⏸ 暂停'}
+        </button>
+      </div>
+      <div ref={ref} className="log-panel h-64 overflow-y-auto p-3 font-mono text-xs">
+        {logs.length === 0
+          ? <p className="text-gray-500 text-center py-8">等待 Agent 事件...</p>
+          : logs.map((l, i) => {
+              const colors = {
+                TASK: 'text-emerald-400 border-emerald-500/30 bg-emerald-900/20',
+                TOOL: 'text-cyan-400 border-cyan-500/30 bg-cyan-900/20',
+                AI: 'text-violet-400 border-violet-500/30 bg-violet-900/20',
+                WARNING: 'text-yellow-400 border-yellow-500/30 bg-yellow-900/20',
+                ERROR: 'text-red-400 border-red-500/30 bg-red-900/20',
+                INFO: 'text-blue-400 border-blue-500/30 bg-blue-900/20'
+              };
+              const c = colors[l.level] || colors.INFO;
+              return (
+                <div key={i} className="flex items-start space-x-2 py-1.5 animate-slide-in">
+                  <span className="text-gray-500 shrink-0 w-16 text-right">{l.time}</span>
+                  <span className={`shrink-0 px-1 py-0.5 rounded text-xs font-medium border ${c}`}>{l.level}</span>
+                  <span className="text-gray-300 break-all">{l.msg}</span>
+                </div>
+              );
+            })
+        }
+      </div>
+    </div>
+  );
+}
+
+function ChatDisplay({ messages }) {
+  const ref = React.useRef(null);
+  React.useEffect(() => { ref.current?.scrollIntoView({ behavior: 'smooth' }); }, [messages]);
+
+  if (messages.length === 0) {
+    return (
+      <div className="bg-white rounded-xl p-4 shadow-sm border border-gray-100 h-64 flex items-center justify-center">
+        <p className="text-gray-400 text-sm">发送消息后 AI 回复将显示在这里...</p>
+      </div>
+    );
+  }
+
+  return (
+    <div className="bg-white rounded-xl p-4 shadow-sm border border-gray-100">
+      <h2 className="text-sm font-semibold text-gray-800 mb-2">AI 对话输出</h2>
+      <div className="overflow-y-auto border border-gray-200 rounded-lg p-3 bg-gray-50" style={{ height: '220px' }}>
+        {messages.map((m, i) => (
+          <div key={i} className={`mb-2 ${m.role === 'user' ? 'text-right' : ''}`}>
+            <div className={`inline-block max-w-[85%] p-2.5 rounded-lg ${
+              m.role === 'user'
+                ? 'bg-blue-500 text-white'
+                : 'bg-white border border-gray-200 text-gray-800'
+            }`}>
+              <p className="text-sm whitespace-pre-wrap">{m.content}</p>
+            </div>
+          </div>
+        ))}
+        <div ref={ref} />
+      </div>
+    </div>
+  );
+}
+
+// ===== 主组件 =====
+function Dashboard() {
+  const [connected, setConnected] = React.useState(false);
+  const [activeNode, setActiveNode] = React.useState(null);
+  const [completedNodes, setCompletedNodes] = React.useState([]);
+  const [messages, setMessages] = React.useState([]);
+  const [logs, setLogs] = React.useState([]);
+  const [paused, setPaused] = React.useState(false);
+  const [processing, setProcessing] = React.useState(false);
+  const [input, setInput] = React.useState('');
+  const [threadId, setThreadId] = React.useState('');
+  const [elapsed, setElapsed] = React.useState(0);
+
+  const elapsedRef = React.useRef(null);
+  const abortRef = React.useRef(null);
+
+  // 隐藏加载骨架屏
+  React.useEffect(() => {
+    const el = document.getElementById('loading-skeleton');
+    if (el) { el.style.display = 'none'; }
+  }, []);
+
+  const addLog = React.useCallback((level, msg) => {
+    const t = new Date().toLocaleTimeString('zh-CN', { hour12: false });
+    setLogs(p => [...p.slice(-500), { time: t, level, msg }]);
+  }, []);
+
+  const startElapsed = React.useCallback(() => {
+    setElapsed(0);
+    elapsedRef.current = setInterval(() => setElapsed(p => p + 1), 1000);
+  }, []);
+
+  const stopElapsed = React.useCallback(() => {
+    if (elapsedRef.current) { clearInterval(elapsedRef.current); elapsedRef.current = null; }
+  }, []);
+
+  const handleEvent = React.useCallback((evt) => {
+    if (!evt) return;
+    switch (evt.type) {
+      case 'stream_started':
+        addLog('TASK', '流式处理已启动');
+        startElapsed();
+        break;
+      case 'connected':
+        addLog('INFO', 'SSE 流已连接');
+        break;
+      case 'node_start':
+        setActiveNode(evt.node);
+        addLog('TASK', `▶ 开始: ${evt.display_name || evt.node}`);
+        break;
+      case 'node_end':
+        setCompletedNodes(p => p.includes(evt.node) ? p : [...p, evt.node]);
+        setActiveNode(p => (p === evt.node ? null : p));
+        addLog('TASK', `✓ 完成: ${evt.display_name || evt.node}`);
+        break;
+      case 'error':
+        addLog('ERROR', evt.content || '未知错误');
+        setMessages(p => [...p, { role: 'system', content: `❌ ${evt.content || '处理请求时发生异常'}`, final: true }]);
+        stopElapsed();
+        setProcessing(false);
+        setActiveNode(null);
+        break;
+      case 'flow_transition':
+        setCompletedNodes(p => p.includes('intent_router') ? p : [...p, 'intent_router']);
+        addLog('TASK', `工作流切换: ${evt.flow === 'pentest' ? '安全工作流' : '通用对话'}`);
+        break;
+      case 'token':
+        setMessages(p => {
+          const m = [...p];
+          const last = m[m.length - 1];
+          if (last && last.role === 'assistant' && !last.final) {
+            m[m.length - 1] = { ...last, content: last.content + evt.content };
+          } else {
+            m.push({ role: 'assistant', content: evt.content, final: false });
+          }
+          return m;
+        });
+        break;
+      case 'message':
+        if (evt.message_type === 'system_data' || evt.message_type === 'error') {
+          addLog(evt.message_type === 'error' ? 'ERROR' : 'INFO', evt.content);
+        } else if (evt.content && evt.content.startsWith('[tool_progress]')) {
+          const rest = evt.content.slice(16);
+          const colonIdx = rest.indexOf(':');
+          const tool = colonIdx > 0 ? rest.slice(0, colonIdx).trim() : rest.trim();
+          const status = colonIdx > 0 ? rest.slice(colonIdx + 1).trim() : '';
+          const isDone = status.startsWith('done');
+          addLog('TOOL', `${isDone ? '📤' : '🔧'} ${tool}${isDone ? ' 完成' : ': ' + status}`);
+        } else {
+          setMessages(p => {
+            const m = [...p];
+            const last = m[m.length - 1];
+            if (last && last.role === 'assistant' && !last.final) {
+              m[m.length - 1] = { ...last, content: evt.content, final: true };
+            } else {
+              m.push({ role: 'assistant', content: evt.content, final: true });
+            }
+            return m;
+          });
+        }
+        break;
+      case 'tool_call':
+        addLog('TOOL', `🔧 调用工具: ${evt.name}${evt.args ? ' ' + JSON.stringify(evt.args).substring(0, 60) : ''}`);
+        break;
+      case 'tool_result': {
+        const txt = String(evt.content || '').substring(0, 100);
+        addLog('TOOL', `📤 结果: ${txt}${evt.content && evt.content.length > 100 ? '...' : ''}`);
+        break;
+      }
+      case 'format_required':
+        addLog('WARNING', '⏸ 需要选择报告格式');
+        stopElapsed();
+        setProcessing(false);
+        break;
+      default:
+        break;
+    }
+  }, [addLog, startElapsed, stopElapsed]);
+
+  const healthCheck = React.useCallback(async () => {
+    try {
+      const r = await fetch('/api/health');
+      if (r.ok) { setConnected(true); addLog('TASK', 'SSE 服务已连接'); return true; }
+    } catch (e) { /* 服务未启动 */ }
+    setConnected(false);
+    return false;
+  }, [addLog]);
+
+  const streamInvoke = React.useCallback(async (msg, tid) => {
+    const ctrl = new AbortController();
+    abortRef.current = ctrl;
+    const timeout = setTimeout(() => ctrl.abort(), 300000);
+    try {
+      const res = await fetch('/api/stream', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ message: msg, thread_id: tid }),
+        signal: ctrl.signal
+      });
+      const reader = res.body.getReader();
+      const decoder = new TextDecoder();
+      let buf = '';
+      while (true) {
+        const { done, value } = await reader.read();
+        if (done) {
+          stopElapsed();
+          setProcessing(false);
+          addLog('TASK', '✅ 工作流执行完成');
+          break;
+        }
+        buf += decoder.decode(value, { stream: true });
+        const parts = buf.split('\n\n');
+        buf = parts.pop() || '';
+        for (const p of parts) {
+          const d = p.trim();
+          if (d.startsWith('data: ')) {
+            try { handleEvent(JSON.parse(d.slice(6))); } catch (e) { /* skip malformed */ }
+          }
+        }
+      }
+    } catch (e) {
+      if (e.name === 'AbortError') addLog('WARNING', '处理超时 (5分钟)');
+      else addLog('ERROR', `连接错误: ${e.message}`);
+      stopElapsed();
+      setProcessing(false);
+    } finally {
+      clearTimeout(timeout);
+    }
+  }, [handleEvent, addLog, stopElapsed]);
+
+  const sendMessage = React.useCallback(async () => {
+    const msg = input.trim();
+    if (!msg || processing) return;
+    setMessages(p => [...p, { role: 'user', content: msg }]);
+    setInput('');
+    setProcessing(true);
+    setCompletedNodes([]);
+    setActiveNode(null);
+    const tid = threadId || crypto.randomUUID();
+    if (!threadId) setThreadId(tid);
+    addLog('TASK', `用户输入: ${msg}`);
+    streamInvoke(msg, tid);
+  }, [input, processing, threadId, addLog, streamInvoke]);
+
+  const handleStart = React.useCallback(() => {
+    setInput('对 example.com 进行完整的安全测试');
+    // 需要延迟以让 React 先更新 state
+    setTimeout(() => {
+      const msg = '对 example.com 进行完整的安全测试';
+      if (!processing) {
+        setMessages(p => [...p, { role: 'user', content: msg }]);
+        setInput('');
+        setProcessing(true);
+        setCompletedNodes([]);
+        setActiveNode(null);
+        const tid = crypto.randomUUID();
+        setThreadId(tid);
+        addLog('TASK', `用户输入: ${msg}`);
+        streamInvoke(msg, tid);
+      }
+    }, 100);
+  }, [processing, addLog, streamInvoke]);
+
+  React.useEffect(() => {
+    healthCheck();
+    return () => {
+      if (abortRef.current) abortRef.current.abort();
+      stopElapsed();
+    };
+  }, [healthCheck, stopElapsed]);
+
+  return (
+    <div className="min-h-screen bg-gray-50 flex flex-col">
+      <TopNav connected={connected} onStart={handleStart} processing={processing} elapsed={elapsed} />
+      <main className="p-3 md:p-4 max-w-7xl mx-auto w-full flex-1 flex flex-col space-y-3 md:space-y-4">
+        <WorkflowBar activeNode={activeNode} completedNodes={completedNodes} />
+
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-3 md:gap-4">
+          {/* 对话输入 + 处理状态 */}
+          <div className="bg-white rounded-xl p-4 shadow-sm border border-gray-100 lg:col-span-2">
+            <h2 className="text-sm font-semibold text-gray-800 mb-2">对话输入</h2>
+            <div className="flex space-x-2">
+              <input
+                type="text"
+                value={input}
+                onChange={e => setInput(e.target.value)}
+                onKeyDown={e => { if (e.key === 'Enter') sendMessage(); }}
+                placeholder="输入测试目标，如: 对 example.com 进行安全测试"
+                disabled={processing}
+                className="flex-1 px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none disabled:bg-gray-100 text-sm"
+              />
+              <button
+                onClick={sendMessage}
+                disabled={processing || !input.trim()}
+                className="bg-blue-500 hover:bg-blue-600 disabled:bg-gray-300 disabled:cursor-not-allowed text-white px-5 py-2 rounded-lg font-medium transition-colors text-sm flex items-center space-x-1 flex-shrink-0"
+              >
+                {processing && <span className="animate-spin inline-block">⏳</span>}
+                <span>{processing ? '处理中' : '发送'}</span>
+              </button>
+            </div>
+            {processing && (
+              <div className="mt-2 flex items-center space-x-2 text-sm text-blue-600">
+                <div className="w-4 h-4 border-2 border-blue-600 border-t-transparent rounded-full animate-spin"></div>
+                <span>Agent 正在处理... 已等待 {Math.floor(elapsed / 60)}分{elapsed % 60}秒</span>
+              </div>
+            )}
+          </div>
+
+          {/* 状态概览 */}
+          <div className="bg-white rounded-xl p-4 shadow-sm border border-gray-100">
+            <h2 className="text-sm font-semibold text-gray-800 mb-2">状态概览</h2>
+            <div className="grid grid-cols-2 gap-2">
+              <div className="bg-blue-50 rounded-lg p-2.5">
+                <p className="text-xs text-gray-600">已完成</p>
+                <p className="text-lg font-bold text-blue-600">{completedNodes.length}</p>
+                <p className="text-xs text-gray-500">/ {WORKFLOW_NODES.length} 节点</p>
+              </div>
+              <div className="bg-green-50 rounded-lg p-2.5">
+                <p className="text-xs text-gray-600">对话</p>
+                <p className="text-lg font-bold text-green-600">{Math.ceil(messages.filter(m => m.role === 'user').length)}</p>
+                <p className="text-xs text-gray-500">轮次</p>
+              </div>
+              <div className="bg-yellow-50 rounded-lg p-2.5">
+                <p className="text-xs text-gray-600">日志</p>
+                <p className="text-lg font-bold text-yellow-600">{logs.length}</p>
+                <p className="text-xs text-gray-500">条</p>
+              </div>
+              <div className="bg-purple-50 rounded-lg p-2.5">
+                <p className="text-xs text-gray-600">事件</p>
+                <p className="text-lg font-bold text-purple-600">
+                  {['TASK', 'TOOL', 'AI', 'WARNING', 'ERROR'].reduce((s, l) => s + logs.filter(x => x.level === l).length, 0)}
+                </p>
+                <p className="text-xs text-gray-500">个</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-3 md:gap-4">
+          <ChatDisplay messages={messages} />
+          {/* 事件统计 */}
+          <div className="bg-white rounded-xl p-4 shadow-sm border border-gray-100">
+            <h2 className="text-sm font-semibold text-gray-800 mb-2">事件统计</h2>
+            <div className="space-y-1.5">
+              {['TASK', 'AI', 'TOOL', 'WARNING', 'ERROR'].map(l => {
+                const cnt = logs.filter(x => x.level === l).length;
+                if (cnt === 0) return null;
+                const dots = { TASK: 'bg-emerald-400', AI: 'bg-violet-400', TOOL: 'bg-cyan-400', WARNING: 'bg-yellow-400', ERROR: 'bg-red-400' };
+                return (
+                  <div key={l} className="flex items-center justify-between py-1.5 border-b border-gray-100">
+                    <div className="flex items-center space-x-1.5">
+                      <span className={`w-2 h-2 rounded-full ${dots[l]}`}></span>
+                      <span className="text-sm text-gray-700">{l}</span>
+                    </div>
+                    <span className="text-sm font-semibold text-gray-500">{cnt}</span>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        </div>
+
+        <EventLog logs={logs} paused={paused} onToggle={() => setPaused(!paused)} />
+      </main>
+    </div>
+  );
+}
+
+// 隐藏骨架屏并渲染
+const rootEl = document.getElementById('root');
+const root = ReactDOM.createRoot(rootEl);
+root.render(
+  React.createElement(ErrorBoundary, null, React.createElement(Dashboard))
+);
+</script>
+</body>
+</html>
